@@ -81,9 +81,9 @@ Esto acelera el diagnóstico y permite resolver incidencias con mayor calidad.
 
 ## Soporte y enlaces
 
-- Web oficial: [https://yhwhcode.lat](https://yhwhcode.lat)
-- Reporte de Issues (GitHub): [PENDIENTE: URL_ISSUES_GITHUB](https://github.com/ORG/REPO/issues)
-- Estado de cuenta y créditos: [PENDIENTE: URL_PANEL_USUARIO](https://yhwhcode.lat)
+- Web oficial: `https://yhwhcode.lat`
+- Reporte de Issues (GitHub): `https://github.com/ClownedDev/YhwhCode/issues`
+- Estado de cuenta y créditos: `https://yhwhcode.lat/dashboard`
 
 ---
 
@@ -184,8 +184,8 @@ Plantilla sugerida:
 ## Soporte y enlaces
 
 - Web oficial: `https://yhwhcode.lat`
-- Issues (bugs y mejoras): `https://github.com/<TU_ORG>/<TU_REPO>/issues`
-- Releases (instaladores): `https://github.com/<TU_ORG>/<TU_REPO>/releases`
+- Issues (bugs y mejoras): `https://github.com/ClownedDev/YhwhCode/issues`
+- Releases (instaladores): `https://yhwhcode.lat/dashboard`
 
 ---
 
